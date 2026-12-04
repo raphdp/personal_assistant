@@ -15,7 +15,7 @@ kind: reference
 **What the three tweets say the system is** (the author's description only — no rule, venue split or holding period is given):
 
 - A "pure arb" engine, "completely delta-neutral", on perpetual-futures DEXs. 12 Nov: "you don't need niche venues: 50% of volume is on hyperliquid."
-- The chart legend, in his own words (12 Nov): "blue is total profit (green line+funding), green is profit from arbs, red is fees" — the engine earns an arbitrage spread **plus funding payments** on delta-neutral positions, and pays exchange fees on top.
+- The chart legend, in the author's own words (12 Nov): "blue is total profit (green line+funding), green is profit from arbs, red is fees" — the engine earns an arbitrage spread **plus funding payments** on delta-neutral positions, and pays exchange fees on top.
 - Operational reality: "new error path found every 2-3 days: every step down is an investment into a more robust engine"; "can wake up to +5% or -5% every day."
 - Plans and claims: "will be the basis of upcoming vault (think Q1)"; "still 1000%+ in APY even on $200k capital."
 - 15 Nov: "We luckily doubled the underlying equity on November 13 after the system had been running without any new issues for almost 48 hours. Then a very volatile window hit yesterday which led to some severe dislocations. Two of the big jumps in the PNL graph below were even BTC arbs, which given the levels of competition you face there + book depth, are basically never trading. Sometimes one day can outperform the entire rest of the month. Imagine giving up after 2 days of losses or break-even."
@@ -43,7 +43,7 @@ kind: reference
 - **Flat stretch (16 Nov – 2 Dec, 16 days).** Total +$30K, arb +$16K: a line that looks flat at this scale.
 - **Second jump (3 Dec, ≈06:00 → ≈21:40).** Five steps of ≈$22–28K each, ≈+$120K on both lines.
 - **Two windows carry the arb line.** ≈$61K + ≈$119K = ≈$180K of the ≈$216K at capture — **83%**. The other ≈35 days made ≈$36K.
-- **Idle time.** Fees — a proxy for fills — are flat in four windows totalling ≈9 of the 37 days (7–8, 10–12, 20–23 and 27–29 Nov). From 29 Nov to 2 Dec fees rose ≈$4.5K while the arb line moved less than $1.5K: trading at break-even. This is the author's "new error path found every 2-3 days", and the "2 days of losses or break-even" the author warns against giving up after.
+- **Idle time.** Fees — a proxy for fills — are flat in four windows totalling ≈9 of the 37 days (7–8, 10–12, 20–23 and 27–29 Nov). From 29 Nov to 2 Dec fees rose ≈$2.5K while the arb line moved less than $1.5K: trading at about break-even. This is the author's "new error path found every 2-3 days", and the "2 days of losses or break-even" the author warns against giving up after.
 - **Funding is a second income line, not a detail.** Total minus arb ≈$21K of ≈$39K on 14 Nov (54%); ≈$40K of ≈$256K at capture (15.5%).
 - **Fees.** $52,099 = 20.3% of the printed total profit. On 14 Nov fees paid ($21K) were larger than the entire arb profit ($18K).
 
