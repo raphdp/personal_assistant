@@ -46,7 +46,7 @@ That is the whole tweet: a list, no commentary, no ranking, no links.
 |---|---|
 | effect-ts | Effect (effect.website): a TypeScript library for side-effectful programs — a typed `Effect` value you compose, errors carried in the type, and retry, timeout, interruption and light concurrency (fibers) built in. |
 | audit log | An append-only record of who changed what and when — the artefact you need after an incident or a disputed action. |
-| local-first | An architecture where the device holds the primary copy of the data and the app works offline; sync and merge run in the background (Ink & Switch's 2019 essay is the reference). |
+| local-first | An architecture where the device holds the primary copy of the data and the app works offline; sync and merge run in the background (Ink & Switch's 2019 essay is the reference; checked at capture). |
 | cloudflare | A platform, not a pattern — used here as backend shorthand: Workers (stateless edge compute), Durable Objects, R2 / D1 / KV storage, Queues. |
 | feature flag | A runtime toggle around a code path: ship dark, switch on without a deploy, kill a bad release in seconds. |
 | gemini neon | A product, not a pattern: Google's Gemini 4 Neon — described by its OpenRouter listing as a fast, mid-priced model in the Gemini 4 family for coding and agentic work (checked at capture). |
