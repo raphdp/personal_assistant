@@ -1,5 +1,5 @@
 ---
-title: "AggressiveQuant (EGP Capital) — Carver's trend + carry futures system (AFTS strategy 11) cleared their 0.8 standalone Sharpe bar gross (0.81), fell to 0.54 after modelled micro-contract costs, and was passed over because it overlapped their existing trend book (simulated correlation 0.41); sub-period Sharpe decays 0.72 → 0.62 → 0.31"
+title: "AggressiveQuant (EGP Capital) — Carver's trend + carry futures system (AFTS strategy 11) cleared their 0.8 standalone Sharpe bar gross (0.81), fell to 0.54 after modelled micro-contract costs, and was passed over because it overlapped their existing trend book (simulated correlation 0.41); after-cost sub-period Sharpe decays 0.72 → 0.62 → 0.31"
 source: https://x.com/AggressiveQuant/status/2127736469406310525
 captured: 2026-12-04
 tags: [trading, twitter, futures, trend-following, carry, carver, advanced-futures-trading-strategies, transaction-costs, backtesting, sharpe, strategy-evaluation, portfolio-fit, aggressivequant, egp-capital]
@@ -18,11 +18,13 @@ kind: reference
 |---|---|
 | Standalone Sharpe before costs | 0.81 — clears their 0.8 bar by 0.01 |
 | Standalone Sharpe after modelled micro-contract commissions, slippage and roll costs | 0.54 — "taking about a third of the simulated return" |
-| Sub-period Sharpe, as stated | 0.72 (2003–08) · 0.62 (2009–17) · 0.31 (2018–26) |
+| Sub-period Sharpe, as stated (after costs — see the reading check below) | 0.72 (2003–08) · 0.62 (2009–17) · 0.31 (2018–26) |
 | Correlation with their existing futures trend book | 0.41 (simulated) |
 | Portfolio test | adding it **lowered** the portfolio's simulated risk-adjusted return → passed |
 
 Closing question: "How much of a published system's edge do you assume survives your own trading costs?"
+
+**Reading check — the sub-period Sharpes are after costs, not gross.** The tweet does not say which. Their year-weighted mean is ≈0.53, matching the stated 0.54 full-period after-cost figure; a 0.81 gross full-period cannot be built from sub-periods that all sit at or below 0.72, because a full-period Sharpe is a volatility-weighted average of its sub-period Sharpes. The chart's slopes agree: against a ≈15.5% calibrated volatility of notional, 2018–26 grosses ≈8 points/yr (≈0.5) and nets ≈4.3/yr (≈0.27, close to the stated 0.31).
 
 **The chart, pixel-read.** Simulated cumulative return on a fixed notional (non-compounded): a before-costs line, an after-costs line, and the "lost to trading costs" wedge between them. Values at the year-label columns, read as the centre of each line against the 0–300 gridlines (±3 points per line):
 
@@ -45,7 +47,7 @@ Closing question: "How much of a published system's edge do you assume survives 
 
 ## Why it matters
 
-- **Costs are the decider — but here the decay is the bigger problem.** The vault's running thread: [[2026-11-27-glancszpigel-stat-arb-portfolio-optimization-equal-weight-wins]] (gross 0.84 → 0.07 at 2 bps), [[2026-11-28-sueppel-macro-quantamental-fx-carry]] (every headline Sharpe pre-cost), [[2026-10-21-setupalpha-trend-system-robustness-tests]] (cost stress as a standard robustness test). This adds a slow, well-documented futures system to the list: a third of the return goes to costs. Yet costs are the *smaller* loss — gross Sharpe more than halves from 0.72 to 0.31 across the three sub-periods, so even at zero cost the 2018–26 slice would not clear the bar. A single full-sample backtest Sharpe hides that; ask for the sub-period cut.
+- **Costs take a third — and the decay takes more.** The vault's running thread: [[2026-11-27-glancszpigel-stat-arb-portfolio-optimization-equal-weight-wins]] (gross 0.84 → 0.07 at 2 bps), [[2026-11-28-sueppel-macro-quantamental-fx-carry]] (every headline Sharpe pre-cost), [[2026-10-21-setupalpha-trend-system-robustness-tests]] (cost stress as a standard robustness test). This adds a slow, well-documented futures system to the list: a third of the return goes to costs. But the after-cost Sharpe falling 0.72 → 0.62 → 0.31 across the three eras is the larger loss: the cost drag is roughly a constant ≈0.27 Sharpe units (0.81 − 0.54), while the 2018–26 slice sits ≈0.4 below the 2003–08 slice. Even before costs the last decade grosses only ≈0.5 (≈8 points/yr of notional) — under the bar. A single full-sample backtest Sharpe hides that; ask for the sub-period cut.
 - **"After costs" is not one number — it is strategy × account size × contract granularity.** EGP models *micro-contract* commissions and slippage, the right assumption for a fund its size. Carver's own 2015 simulation of his broader system (qoppac.blogspot.com, "Simulating my futures system", £500k account) lost 0.06 Sharpe to costs (0.94 → 0.88) *after* dropping fast rules on expensive instruments. Different system, era and capital — not like-for-like — but the contrast says the "third lost to costs" is a property of EGP's setup as much as of the strategy. Compare [[2026-11-09-zenomtrader-verified-only-costs-sharpe]]: verified-track-record strategies held a median 0.9 Sharpe after "realistic trading costs" on QuantConnect — whose cost model, which contracts and which period decide the answer.
 - **The decisive filter was the portfolio test.** The system *passed* the standalone bar; what sank it was 0.41 correlation with a trend book they already run — little marginal diversification, lower portfolio risk-adjusted return. "Passed" here means redundant for *their* book, not "bad strategy". Same principle as [[2026-11-17-systemtheoryhq-portfolio-of-systems]] seen from the other side: a system is worth what it adds to the combination.
 - **Carver's numbers replicate; that is not the question.** [[2026-11-05-zenomtrader-verified-author-sharpe-split]]: Carver's and Concretum's published numbers reproduced 9 of 10. Replication fidelity and post-cost, post-decade profitability are separate issues.
