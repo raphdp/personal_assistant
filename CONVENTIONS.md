@@ -4,13 +4,13 @@ This repo is the **git-backed second brain** (Obsidian-compatible). The Libraria
 
 ## Layout
 - `Notes/` — one reference note per captured item (article / tweet / reel / page).
-- `Dating/` — dating / dating-app notes (carved out of Notes on user request 2026-11-04; same `.qmd` format + frontmatter as Notes/).
+- `Dating/` — dating / dating-app notes (carved out of Notes on user request 2026-11-04; same `.md` note format + frontmatter as Notes/).
 - `Tasks/Inbox.md` — actionable items captured from links, plain checkboxes.
 - `Daily/` — (optional) daily logs / weekly summaries from other agents, routed via the Librarian.
 
 ## Reference notes
-- Format: **`.qmd`** (Quarto markdown) — per the authoritative design spec; **user-confirmed 2026-07-02**. (Obsidian won't index `.qmd` natively; the tasks file stays `.md`. Switch is a one-line change if ever desired.)
-- Filename: `Notes/YYYY-MM-DD-<slug>.qmd` (date = capture date).
+- Format: **`.md`** (plain Markdown) — **user-confirmed 2026-12-08**: switched back from `.qmd` (Quarto markdown, used 2026-07-02 → 2026-12-08) so Obsidian indexes every note natively and the graph view covers them. All existing notes were renamed; the design spec was updated to match.
+- Filename: `Notes/YYYY-MM-DD-<slug>.md` (date = capture date).
 - YAML frontmatter: `title`, `source` (URL), `captured` (date), `tags: [...]`, `kind: reference | actionable | both`.
 
 ## Actionable links
@@ -19,7 +19,7 @@ This repo is the **git-backed second brain** (Obsidian-compatible). The Libraria
 
 ## Sport (training log)
 - `Sport/Sport Dashboard.md` — the at-a-glance view (this week, 4-week trends, latest sessions, today's plan, PBs). The Fitness Coach keeps it current.
-- `Sport/Running/`, `Sport/Gym/` — one note per session: `YYYY-MM-DD-<slug>.md` from `_templates/run.md` / `_templates/gym.md` (`.md` so Obsidian indexes them; not `.qmd`).
+- `Sport/Running/`, `Sport/Gym/` — one note per session: `YYYY-MM-DD-<slug>.md` from `_templates/run.md` / `_templates/gym.md` (`.md`, same as every other vault note).
 - Data in via Telegram-forwarded sessions (manual) for now; Strava/Strong auto-import pending user green-light.
 
 ## People (dossiers)
