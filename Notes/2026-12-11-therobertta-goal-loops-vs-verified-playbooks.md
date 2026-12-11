@@ -36,7 +36,7 @@ kind: both
 
 | Claim | What the sources show |
 |---|---|
-| "Over 4,000 PRs" | Unverifiable. Her own talk claims 2,500 PRs in August 2026; GitHub's search API shows **1,362 merged public pull requests** authored by poteto (1,546 in any state). Private repositories are not counted, so 4,000 is not implausible — only unconfirmed. |
+| "Over 4,000 PRs" | Unconfirmed. Her September talk claims 2,500 PRs in August 2026, and her November talk 3,000 in the month before it, inside a team total of 11,000 ([[2026-12-11-poteto-all-code-is-slop-code-summit-talk]]). GitHub's search API shows **1,362 merged public pull requests** authored by poteto (1,546 in any state). Private repositories are not counted, so 4,000 is not implausible — only unconfirmed. |
 | "Grok Bot team at SpaceX AI" | GitHub lists her company as `@xai-org` ("Software Engineer @xai-org & @react compiler core team"); a field guide says Grok Bot at SpaceX AI, React Compiler core team, after Cursor, Meta and Netflix. Consistent. |
 | "50 plus playbooks" | Off by the sources: **22–23 playbooks** and roughly **50 skills** (one listing: 35 skills, 22 playbooks, 24 principles). The caption appears to fold the skills into the playbooks. Counts "change almost daily". |
 | "Goal loops are 2 to 3× token-hungry" | One practitioner's estimate, attributed to Theo; his published piece gives the anecdote (3 million tokens, three comments), not a ratio. |
@@ -52,6 +52,7 @@ kind: both
 
 ## Links
 
+- [[2026-12-11-poteto-all-code-is-slop-code-summit-talk]] — her November talk: the documented 3,000 and 11,000 figures, and the trust pyramid
 - [[2026-12-11-therobertta-feature-map-create-verification-skill]] — the reel a minute later: what a verifier needs first (a feature map), and the verification skill read from its source
 - [[2026-10-01-poteto-2500-prs-talk]] — the primary source: her talk, still unwatched
 - [[2026-10-01-pocock-lock-down-agents]] — Pocock's takeaways from that talk

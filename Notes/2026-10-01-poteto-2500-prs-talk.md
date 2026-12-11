@@ -20,5 +20,6 @@ The source talk: **"here's how i shipped 2,500 PRs last month to production."** 
 
 ## Links
 
+- [[2026-12-11-poteto-all-code-is-slop-code-summit-talk]] — her November talk: 3,000 of a team's 11,000 PRs a month, about 0.5% reverted, and the trust pyramid
 - [[2026-10-01-pocock-lock-down-agents]] — Pocock's takeaways from this talk.
 - [[2026-09-26-pocock-retro-pr-talk]] — the review-throughput counterpart from the same ecosystem.
