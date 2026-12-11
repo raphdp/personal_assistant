@@ -28,7 +28,8 @@ The desk has run a wallet watcher since August: a ping on every new transaction 
 - **The 97c+ filter**, on the two watched wallets only. A buy at 97 cents is parking money for yield; a *sale* of a 98-cent position is left unfiltered because that is the informative one. The own wallets keep every fill: their pings are the trade record.
 - **Own-position move alerts.** Positions worth $1,000 or more ping when the price travels 4 cents within 15 minutes, or 8 cents from the first price the monitor saw. Both directions; each position re-arms after an alert and has a 5-minute cooldown.
 - **The "Open market" link** on every ping, as in the author's screenshot.
-- Delivery on both channels, per the standing rule for alerts. Spec and runbook: `lattice-desk/docs/2026-12-11-wallet-watch-whale-upgrade.md`.
+- **Telegram for everything, WhatsApp for the important updates only** — watched-wallet pings, position-move alerts, and an own-wallet fill of $5,000 or more. The mirror had carried every ping for about ten minutes when the user narrowed it.
+- Spec and runbook: `lattice-desk/docs/2026-12-11-wallet-watch-whale-upgrade.md`.
 
 ## Why it matters
 
