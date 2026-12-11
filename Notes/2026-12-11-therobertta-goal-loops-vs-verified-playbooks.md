@@ -52,6 +52,7 @@ kind: both
 
 ## Links
 
+- [[2026-12-11-therobertta-feature-map-create-verification-skill]] — the reel a minute later: what a verifier needs first (a feature map), and the verification skill read from its source
 - [[2026-10-01-poteto-2500-prs-talk]] — the primary source: her talk, still unwatched
 - [[2026-10-01-pocock-lock-down-agents]] — Pocock's takeaways from that talk
 - [[2026-10-19-bibryam-agentic-verification]] — stop reading diffs, let agents test their own work
