@@ -42,6 +42,7 @@ kind: reference
 
 ## Links
 
+- [[2026-12-13-quilloxbt-lauren-tan-trust-curve-workshop]] — her earlier workshop: the trust curve, the kitchen, and the 600 pull requests of guardrails, checked line by line
 - [[2026-12-11-cristiancruz-app-map-claude-code-test]] — the reel that adapts the feature map as a file index, and what that leaves out
 - [[2026-12-11-therobertta-feature-map-create-verification-skill]] — the skill that implements map and driver
 - [[2026-12-11-therobertta-goal-loops-vs-verified-playbooks]] — the playbooks and the separate verifiers
